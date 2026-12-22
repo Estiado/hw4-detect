@@ -1,710 +1,757 @@
 {
-  "checkpoints": [
-    {
-      "path": "runs/objects_full_v1/weights/best.pt",
-      "sha256": "f33b55da8366c137b72ebfecd5937dec280cff60f0681a33d017c8ba76945d92",
-      "names": {
-        "0": "water_brand_a",
-        "1": "water_brand_b",
-        "2": "chips_flavor_a",
-        "3": "chips_flavor_b",
-        "4": "shampoo"
-      },
-      "ultralytics": "8.4.225",
-      "epoch_field": -1,
-      "training_args": {
-        "model": "yolo26n.pt",
-        "epochs": 60,
-        "imgsz": 640,
-        "batch": 8,
-        "workers": 2,
-        "device": "0",
-        "optimizer": "AdamW",
-        "seed": 0,
-        "deterministic": true,
-        "resume": false,
-        "degrees": 0.0,
-        "flipud": 0.0,
-        "fliplr": 0.5,
-        "mosaic": 1.0,
-        "close_mosaic": 10
-      },
-      "validation_scores": {
-        "Precision": 0.88964,
-        "Recall": 0.78833,
-        "mAP50": 0.88505,
-        "mAP50–95": 0.6561
+  "model": "v2",
+  "architecture": "YOLO26n",
+  "ultralytics": "8.4.225",
+  "torch": "2.12.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "names": [
+    "nongfu_spring",
+    "cestbon",
+    "lays_mexican_chicken_tomato",
+    "lays_cucumber",
+    "hair_conditioner",
+    "computer_mouse",
+    "milk_carton_950ml",
+    "tissue_pack"
+  ],
+  "display": [
+    "农夫山泉 550 mL",
+    "怡宝 555 mL",
+    "乐事墨西哥鸡汁番茄味 75 g",
+    "乐事黄瓜味 75 g",
+    "护发素",
+    "鼠标",
+    "950 mL 牛奶盒",
+    "袋装抽纸"
+  ],
+  "stats": {
+    "train": {
+      "images": 579,
+      "labels": 579,
+      "empty": 43,
+      "boxes": 904,
+      "counts": [
+        164,
+        142,
+        40,
+        42,
+        79,
+        135,
+        113,
+        189
+      ],
+      "pictures": [
+        151,
+        115,
+        40,
+        42,
+        79,
+        135,
+        113,
+        189
+      ],
+      "batches": {
+        "bg01": 34,
+        "c01": 34,
+        "c01_retry": 25,
+        "m01": 44,
+        "m01_retry": 13,
+        "mix01": 59,
+        "mouse01": 39,
+        "mouse01_retry": 44,
+        "p01": 24,
+        "p01_retry": 10,
+        "p04": 45,
+        "s01": 23,
+        "s04": 4,
+        "s05": 11,
+        "s11": 36,
+        "s11_retry": 25,
+        "s14": 7,
+        "s21": 15,
+        "s31": 28,
+        "t01": 47,
+        "t01_retry": 12
       }
     },
-    {
-      "path": "runs/objects_full_v1-2/weights/best.pt",
-      "sha256": "f18aa86961ae0cb6d44bed0a192ace5c9a28ab59995f2d4c26c90b4e7a523884",
-      "names": {
-        "0": "water_brand_a",
-        "1": "water_brand_b",
-        "2": "chips_flavor_a",
-        "3": "chips_flavor_b",
-        "4": "shampoo"
-      },
-      "ultralytics": "8.4.225",
-      "epoch_field": -1,
-      "training_args": {
-        "model": "runs/objects_full_v1/weights/best.pt",
-        "epochs": 30,
-        "imgsz": 640,
-        "batch": 8,
-        "workers": 2,
-        "device": "0",
-        "optimizer": "AdamW",
-        "seed": 0,
-        "deterministic": true,
-        "resume": false,
-        "degrees": 0.0,
-        "flipud": 0.0,
-        "fliplr": 0.5,
-        "mosaic": 1.0,
-        "close_mosaic": 10
-      },
-      "validation_scores": {
-        "Precision": 0.96614,
-        "Recall": 0.92732,
-        "mAP50": 0.96916,
-        "mAP50–95": 0.73846
+    "val": {
+      "images": 164,
+      "labels": 164,
+      "empty": 5,
+      "boxes": 250,
+      "counts": [
+        66,
+        22,
+        15,
+        17,
+        15,
+        25,
+        35,
+        55
+      ],
+      "pictures": [
+        64,
+        22,
+        15,
+        17,
+        15,
+        25,
+        35,
+        55
+      ],
+      "batches": {
+        "c02": 18,
+        "m02": 24,
+        "mix02": 16,
+        "mouse02": 20,
+        "p02": 15,
+        "s02": 28,
+        "s06": 7,
+        "s12": 18,
+        "t02": 18
+      }
+    },
+    "test": {
+      "images": 109,
+      "labels": 109,
+      "empty": 0,
+      "boxes": 290,
+      "counts": [
+        66,
+        33,
+        16,
+        16,
+        5,
+        42,
+        56,
+        56
+      ],
+      "pictures": [
+        53,
+        33,
+        16,
+        16,
+        5,
+        42,
+        56,
+        56
+      ],
+      "batches": {
+        "c03": 12,
+        "m03": 21,
+        "mouse03": 15,
+        "p03": 5,
+        "s03": 14,
+        "s13": 22,
+        "t03": 20
       }
     }
-  ],
-  "training": [
-    {
-      "run": "smoke",
-      "results_csv": "runs/smoke/results.csv",
-      "results_sha256": "c6a81c8903d9f17b581497c997f9ae915d5dbbcaac4a60106d98e9889ffec92a",
-      "args_yaml": "runs/smoke/args.yaml",
-      "args_sha256": "66ec2d9386298dd1f53783b3a98c6c791a2519df41021bdf5d2e13ecff348c8f",
-      "settings": {
-        "model": "yolo26n.pt",
-        "epochs": 1,
-        "imgsz": 416,
-        "batch": 4,
-        "workers": 0,
-        "device": "cpu",
-        "optimizer": "auto",
-        "seed": 0,
-        "deterministic": true,
-        "resume": false,
-        "degrees": 0.0,
-        "flipud": 0.0,
-        "fliplr": 0.5,
-        "mosaic": 1.0,
-        "close_mosaic": 10
-      },
-      "completed_epochs": 1,
-      "peak_epoch": "1",
-      "peak_scores": {
-        "Precision": 0.27245,
-        "Recall": 0.35089,
-        "mAP50": 0.24826,
-        "mAP50–95": 0.09945
-      },
-      "checkpoint": {
-        "path": "runs/smoke/weights/best.pt",
-        "sha256": "e3b85597f977bdcac76f41a3847c54a7b6b85a90455bdccf780ab07aaf917d9b",
-        "names": {
-          "0": "water_brand_a",
-          "1": "water_brand_b",
-          "2": "chips_flavor_a",
-          "3": "chips_flavor_b",
-          "4": "shampoo"
-        },
-        "ultralytics": "8.4.225",
-        "epoch_field": -1,
-        "training_args": {
-          "model": "yolo26n.pt",
-          "epochs": 1,
-          "imgsz": 416,
-          "batch": 4,
-          "workers": 0,
-          "device": "cpu",
-          "optimizer": "AdamW",
-          "seed": 0,
-          "deterministic": true,
-          "resume": false,
-          "degrees": 0.0,
-          "flipud": 0.0,
-          "fliplr": 0.5,
-          "mosaic": 1.0,
-          "close_mosaic": 10
-        },
-        "validation_scores": {
-          "Precision": 0.27245,
-          "Recall": 0.35089,
-          "mAP50": 0.24826,
-          "mAP50–95": 0.09945
-        }
-      },
-      "checkpoint_optimizer": "AdamW",
-      "checkpoint_scores_match_peak": true
-    },
-    {
-      "run": "objects_full_v1",
-      "results_csv": "runs/objects_full_v1/results.csv",
-      "results_sha256": "5a83c3d3a384d89e13c02263d71f0d82118bbb8b26b03d280dc242a9a23ff4b8",
-      "args_yaml": "runs/objects_full_v1/args.yaml",
-      "args_sha256": "5fcfdd2acd3044a95b16a4f0492252647f908d2c85f2df6bb380dc2355a7306b",
-      "settings": {
-        "model": "yolo26n.pt",
-        "epochs": 60,
-        "imgsz": 640,
-        "batch": 8,
-        "workers": 2,
-        "device": "0",
-        "optimizer": "auto",
-        "seed": 0,
-        "deterministic": true,
-        "resume": false,
-        "degrees": 0.0,
-        "flipud": 0.0,
-        "fliplr": 0.5,
-        "mosaic": 1.0,
-        "close_mosaic": 10
-      },
-      "completed_epochs": 60,
-      "peak_epoch": "39",
-      "peak_scores": {
-        "Precision": 0.88964,
-        "Recall": 0.78833,
-        "mAP50": 0.88505,
-        "mAP50–95": 0.6561
-      },
-      "checkpoint": {
-        "path": "runs/objects_full_v1/weights/best.pt",
-        "sha256": "f33b55da8366c137b72ebfecd5937dec280cff60f0681a33d017c8ba76945d92",
-        "names": {
-          "0": "water_brand_a",
-          "1": "water_brand_b",
-          "2": "chips_flavor_a",
-          "3": "chips_flavor_b",
-          "4": "shampoo"
-        },
-        "ultralytics": "8.4.225",
-        "epoch_field": -1,
-        "training_args": {
-          "model": "yolo26n.pt",
-          "epochs": 60,
-          "imgsz": 640,
-          "batch": 8,
-          "workers": 2,
-          "device": "0",
-          "optimizer": "AdamW",
-          "seed": 0,
-          "deterministic": true,
-          "resume": false,
-          "degrees": 0.0,
-          "flipud": 0.0,
-          "fliplr": 0.5,
-          "mosaic": 1.0,
-          "close_mosaic": 10
-        },
-        "validation_scores": {
-          "Precision": 0.88964,
-          "Recall": 0.78833,
-          "mAP50": 0.88505,
-          "mAP50–95": 0.6561
-        }
-      },
-      "checkpoint_optimizer": "AdamW",
-      "checkpoint_scores_match_peak": true
-    },
-    {
-      "run": "objects_full_v1-2",
-      "results_csv": "runs/objects_full_v1-2/results.csv",
-      "results_sha256": "44c3c24996c323e92257b15e1c7280c19333369359587d28e30beb6ee53d71a4",
-      "args_yaml": "runs/objects_full_v1-2/args.yaml",
-      "args_sha256": "f9f683e02a64c20ba170781c25c79b67872f8e944203daa6ababfbb22f935940",
-      "settings": {
-        "model": "runs/objects_full_v1/weights/best.pt",
-        "epochs": 30,
-        "imgsz": 640,
-        "batch": 8,
-        "workers": 2,
-        "device": "0",
-        "optimizer": "auto",
-        "seed": 0,
-        "deterministic": true,
-        "resume": false,
-        "degrees": 0.0,
-        "flipud": 0.0,
-        "fliplr": 0.5,
-        "mosaic": 1.0,
-        "close_mosaic": 10
-      },
-      "completed_epochs": 30,
-      "peak_epoch": "21",
-      "peak_scores": {
-        "Precision": 0.96614,
-        "Recall": 0.92732,
-        "mAP50": 0.96916,
-        "mAP50–95": 0.73846
-      },
-      "checkpoint": {
-        "path": "runs/objects_full_v1-2/weights/best.pt",
-        "sha256": "f18aa86961ae0cb6d44bed0a192ace5c9a28ab59995f2d4c26c90b4e7a523884",
-        "names": {
-          "0": "water_brand_a",
-          "1": "water_brand_b",
-          "2": "chips_flavor_a",
-          "3": "chips_flavor_b",
-          "4": "shampoo"
-        },
-        "ultralytics": "8.4.225",
-        "epoch_field": -1,
-        "training_args": {
-          "model": "runs/objects_full_v1/weights/best.pt",
-          "epochs": 30,
-          "imgsz": 640,
-          "batch": 8,
-          "workers": 2,
-          "device": "0",
-          "optimizer": "AdamW",
-          "seed": 0,
-          "deterministic": true,
-          "resume": false,
-          "degrees": 0.0,
-          "flipud": 0.0,
-          "fliplr": 0.5,
-          "mosaic": 1.0,
-          "close_mosaic": 10
-        },
-        "validation_scores": {
-          "Precision": 0.96614,
-          "Recall": 0.92732,
-          "mAP50": 0.96916,
-          "mAP50–95": 0.73846
-        }
-      },
-      "checkpoint_optimizer": "AdamW",
-      "checkpoint_scores_match_peak": true
-    }
-  ],
-  "evaluation": {
+  },
+  "sha256": "340886dea520e2fc38060d18239488d8140e6525734a7cf13e3e88ed155c12a8",
+  "training": {
+    "winner": "v2",
     "validation": {
-      "split": "test",
-      "imgsz": 640,
-      "device": "0",
-      "conf": 0.001,
-      "iou": 0.7,
-      "batch": 4,
-      "workers": 0,
-      "plots": false
-    },
-    "prediction": {
-      "imgsz": 640,
-      "device": "0",
-      "conf": 0.25,
-      "iou": 0.7
-    },
-    "match_iou": 0.5,
-    "top_k": 6,
-    "rows": 3,
-    "origin": "archived_comparison",
-    "recorded_date": "2026-12-05",
-    "original_markdown_sha256": "faab33dcb98dcf2045d089d9ab9c79da544886135ffb5dadec768eb37106500f",
-    "original_report": "runs/comparisons/20261205_224327_568884/comparison.md",
-    "test_metrics_decimal_places": 4
-  },
-  "sample_counts": {
-    "total": 53,
-    "improved": 28,
-    "selected": 6
-  },
-  "dataset": {
-    "yaml": "dataset/data.yaml",
-    "names": {
-      "0": "water_brand_a",
-      "1": "water_brand_b",
-      "2": "chips_flavor_a",
-      "3": "chips_flavor_b",
-      "4": "shampoo"
-    },
-    "splits": {
-      "train": {
-        "images": 110,
-        "label_files": 109,
-        "boxes": 151,
-        "class_boxes": {
-          "0": 65,
-          "1": 22,
-          "2": 15,
-          "3": 13,
-          "4": 36
-        },
-        "class_images": {
-          "0": 54,
-          "1": 22,
-          "2": 15,
-          "3": 13,
-          "4": 36
-        },
-        "batches": {
-          "c01": 20,
-          "p01": 11,
-          "p04": 25,
-          "s01": 23,
-          "s04": 4,
-          "s05": 11,
-          "s11": 16
-        },
-        "batch_boxes": {
-          "c01": {
-            "2": 15,
-            "3": 13
-          },
-          "p01": {
-            "4": 11,
-            "0": 7,
-            "1": 6
-          },
-          "p04": {
-            "4": 25
-          },
-          "s01": {
-            "0": 23
-          },
-          "s04": {
-            "0": 3
-          },
-          "s05": {
-            "0": 22
-          },
-          "s11": {
-            "1": 16,
-            "0": 10
-          }
-        },
-        "missing_labels": [
-          "dataset/images/train/s04_00001.jpg"
+      "v2": {
+        "overall": [
+          0.9541129935822892,
+          0.9318251746728601,
+          0.966080304809381,
+          0.7861296677913543
         ],
-        "empty_labels": [],
-        "invalid_rows": [],
-        "orphan_labels": [],
-        "sha256": "fdaf7c62cad55af2c0acb63a10df9ae5002152185b36d573b2e9afb25660b795"
-      },
-      "val": {
-        "images": 86,
-        "label_files": 84,
-        "boxes": 124,
-        "class_boxes": {
-          "0": 56,
-          "1": 21,
-          "2": 15,
-          "3": 17,
-          "4": 15
-        },
-        "class_images": {
-          "0": 54,
-          "1": 21,
-          "2": 15,
-          "3": 17,
-          "4": 15
-        },
-        "batches": {
-          "c02": 18,
-          "p02": 15,
-          "s02": 28,
-          "s06": 7,
-          "s12": 18
-        },
-        "batch_boxes": {
-          "c02": {
-            "2": 15,
-            "3": 17
-          },
-          "p02": {
-            "4": 15,
-            "0": 4,
-            "1": 5
-          },
-          "s02": {
-            "0": 26
-          },
-          "s06": {
-            "0": 9
-          },
-          "s12": {
-            "1": 16,
-            "0": 17
-          }
-        },
-        "missing_labels": [
-          "dataset/images/val/s02_00020.jpg",
-          "dataset/images/val/s02_00027.jpg"
-        ],
-        "empty_labels": [],
-        "invalid_rows": [],
-        "orphan_labels": [],
-        "sha256": "3c5ca2ad05b7c080e92a9002543802ea7dbcf8ecb287bfe17fdd7822314a4bf4"
-      },
-      "test": {
-        "images": 53,
-        "label_files": 53,
-        "boxes": 128,
-        "class_boxes": {
-          "0": 61,
-          "1": 30,
-          "2": 16,
-          "3": 16,
-          "4": 5
-        },
-        "class_images": {
-          "0": 47,
-          "1": 30,
-          "2": 16,
-          "3": 16,
-          "4": 5
-        },
-        "batches": {
-          "c03": 12,
-          "p03": 5,
-          "s03": 14,
-          "s13": 22
-        },
-        "batch_boxes": {
-          "c03": {
-            "0": 6,
-            "1": 6,
-            "2": 11,
-            "3": 11
-          },
-          "p03": {
-            "4": 5,
-            "1": 5,
-            "0": 5,
-            "3": 5,
-            "2": 5
-          },
-          "s03": {
-            "0": 14
-          },
-          "s13": {
-            "0": 36,
-            "1": 19
-          }
-        },
-        "missing_labels": [],
-        "empty_labels": [],
-        "invalid_rows": [],
-        "orphan_labels": [],
-        "sha256": "4ee6d3b850e3d49a1e0837177299c63b0a715a92193698dc31e08e26fe0097e6"
-      }
-    },
-    "shared_batches": [],
-    "cross_split_duplicate_groups": 0
-  },
-  "comparison_pair": [
-    "objects_full_v1",
-    "objects_full_v1-2"
-  ],
-  "results": [
-    {
-      "run": "objects_full_v1",
-      "overall": {
-        "Precision": 0.9038,
-        "Recall": 0.6923,
-        "mAP50": 0.8417,
-        "mAP50–95": 0.537
-      },
-      "per_class": {
-        "0": {
-          "Precision": 0.9053,
-          "Recall": 0.6885,
-          "AP50": 0.8261,
-          "AP50–95": 0.5507
-        },
-        "1": {
-          "Precision": 0.8047,
-          "Recall": 0.9618,
-          "AP50": 0.9559,
-          "AP50–95": 0.64
-        },
-        "2": {
-          "Precision": 0.809,
-          "Recall": 0.875,
-          "AP50": 0.8905,
-          "AP50–95": 0.4848
-        },
-        "3": {
-          "Precision": 1.0,
-          "Recall": 0.9364,
-          "AP50": 0.9703,
-          "AP50–95": 0.6568
-        },
-        "4": {
-          "Precision": 1.0,
-          "Recall": 0.0,
-          "AP50": 0.5659,
-          "AP50–95": 0.3528
-        }
-      }
-    },
-    {
-      "run": "objects_full_v1-2",
-      "overall": {
-        "Precision": 0.8422,
-        "Recall": 0.8514,
-        "mAP50": 0.9044,
-        "mAP50–95": 0.5951
-      },
-      "per_class": {
-        "0": {
-          "Precision": 0.7548,
-          "Recall": 0.7869,
-          "AP50": 0.7915,
-          "AP50–95": 0.5257
-        },
-        "1": {
-          "Precision": 0.9605,
-          "Recall": 0.8119,
-          "AP50": 0.9407,
-          "AP50–95": 0.6989
-        },
-        "2": {
-          "Precision": 0.8288,
-          "Recall": 0.9083,
-          "AP50": 0.9322,
-          "AP50–95": 0.5991
-        },
-        "3": {
-          "Precision": 0.8206,
-          "Recall": 0.75,
-          "AP50": 0.8573,
-          "AP50–95": 0.5151
-        },
-        "4": {
-          "Precision": 0.8464,
-          "Recall": 1.0,
-          "AP50": 1.0,
-          "AP50–95": 0.6369
-        }
-      }
-    }
-  ],
-  "sample_pages": {
-    "test_boxes_01.png": [
-      {
-        "name": "p03_00001.jpg",
-        "false_positives": [
-          2,
-          0
-        ],
-        "misses": [
-          2,
-          0
-        ],
-        "iou": [
-          0.84,
-          0.87
-        ],
-        "confidence": [
-          0.8,
-          0.8
+        "per_class": [
+          [
+            0.9801202821191402,
+            1.0,
+            1.0,
+            0.7928469839234529
+          ],
+          [
+            0.9099755833469672,
+            0.9090909090909091,
+            0.900990099009901,
+            0.7773659508808024
+          ],
+          [
+            0.982123149196362,
+            1.0,
+            1.0,
+            0.8249421370708498
+          ],
+          [
+            1.0,
+            0.9462593246513525,
+            1.0,
+            0.7492386908374096
+          ],
+          [
+            0.9688793322751726,
+            1.0,
+            1.0,
+            0.8174677467746776
+          ],
+          [
+            0.9209242399724511,
+            0.9320151196418633,
+            0.9853980092969509,
+            0.8701186568069463
+          ],
+          [
+            0.9454124212182319,
+            0.9898477866097837,
+            0.9951833021139953,
+            0.8083639617646631
+          ],
+          [
+            0.9254689405299882,
+            0.6773882573889726,
+            0.8470710280542011,
+            0.6486932142720333
+          ]
         ]
       },
-      {
-        "name": "s03_00019.jpg",
-        "false_positives": [
-          1,
-          0
+      "realism": {
+        "overall": [
+          0.9312705073753071,
+          0.9260050805203168,
+          0.968117212829938,
+          0.7844505889082909
         ],
-        "misses": [
-          0,
-          0
-        ],
-        "iou": [
-          0.66,
-          0.7
-        ],
-        "confidence": [
-          0.66,
-          0.89
-        ]
-      },
-      {
-        "name": "s03_00018.jpg",
-        "false_positives": [
-          1,
-          0
-        ],
-        "misses": [
-          0,
-          0
-        ],
-        "iou": [
-          0.83,
-          0.85
-        ],
-        "confidence": [
-          0.66,
-          0.6
+        "per_class": [
+          [
+            0.9985055863719687,
+            1.0,
+            1.0,
+            0.7764041380767119
+          ],
+          [
+            0.8068606674530436,
+            0.9090909090909091,
+            0.900990099009901,
+            0.7867491749174917
+          ],
+          [
+            0.958822002618586,
+            1.0,
+            1.0,
+            0.8333038748752578
+          ],
+          [
+            1.0,
+            0.9539820624712575,
+            1.0,
+            0.7512490479817212
+          ],
+          [
+            0.8549503494126616,
+            1.0,
+            1.0,
+            0.8124024710163325
+          ],
+          [
+            0.8920932431933097,
+            0.88,
+            0.9641912436546742,
+            0.8469731179517765
+          ],
+          [
+            0.9692676096721025,
+            0.9013313089640047,
+            0.9966996699669969,
+            0.8059021026555154
+          ],
+          [
+            0.9696646002807848,
+            0.7636363636363637,
+            0.8830566900079321,
+            0.6626207837915198
+          ]
         ]
       }
+    },
+    "history": {
+      "v2": {
+        "epochs": 19,
+        "peak": 9,
+        "val": [
+          0.954,
+          0.93169,
+          0.9661,
+          0.78648
+        ],
+        "best_sha256": "340886dea520e2fc38060d18239488d8140e6525734a7cf13e3e88ed155c12a8"
+      }
+    },
+    "policy": "使用本次补充训练的验证集 mAP50–95 最高轮次。另列起始权重在相同验证集上的得分。"
+  },
+  "original_test": {
+    "overall": [
+      0.8422285569752954,
+      0.8514125624388734,
+      0.9043546057213495,
+      0.5951179159392855
     ],
-    "test_boxes_02.png": [
-      {
-        "name": "s03_00023.jpg",
-        "false_positives": [
-          1,
-          0
-        ],
-        "misses": [
-          0,
-          0
-        ],
-        "iou": [
-          0.92,
-          0.85
-        ],
-        "confidence": [
-          0.83,
-          0.88
-        ]
-      },
-      {
-        "name": "p03_00021.jpg",
-        "false_positives": [
-          0,
-          0
-        ],
-        "misses": [
-          4,
-          3
-        ],
-        "iou": [
-          0.85,
-          0.84
-        ],
-        "confidence": [
-          0.78,
-          0.87
-        ]
-      },
-      {
-        "name": "s13_00077.jpg",
-        "false_positives": [
-          2,
-          0
-        ],
-        "misses": [
-          1,
-          1
-        ],
-        "iou": [
-          0.79,
-          0.84
-        ],
-        "confidence": [
-          0.64,
-          0.51
-        ]
-      }
+    "per_class": [
+      [
+        0.7547987010954857,
+        0.7868852459016393,
+        0.7915351343217717,
+        0.5256945106238228
+      ],
+      [
+        0.960548778317772,
+        0.8118901968850585,
+        0.9407338914903024,
+        0.6988806704913579
+      ],
+      [
+        0.8287509599070854,
+        0.9082873694076692,
+        0.9322241502500765,
+        0.5990544863443474
+      ],
+      [
+        0.8206191505346588,
+        0.75,
+        0.8572798525445966,
+        0.5151022979040377
+      ],
+      [
+        0.8464251950214754,
+        1.0,
+        1.0,
+        0.6368576143328619
+      ]
     ]
+  },
+  "metrics": {
+    "sha256": "340886dea520e2fc38060d18239488d8140e6525734a7cf13e3e88ed155c12a8",
+    "model": "v2",
+    "val": {
+      "overall": [
+        0.9541129935822892,
+        0.9318251746728601,
+        0.966080304809381,
+        0.7861296677913543
+      ],
+      "per_class": [
+        [
+          0.9801202821191402,
+          1.0,
+          1.0,
+          0.7928469839234529
+        ],
+        [
+          0.9099755833469672,
+          0.9090909090909091,
+          0.900990099009901,
+          0.7773659508808024
+        ],
+        [
+          0.982123149196362,
+          1.0,
+          1.0,
+          0.8249421370708498
+        ],
+        [
+          1.0,
+          0.9462593246513525,
+          1.0,
+          0.7492386908374096
+        ],
+        [
+          0.9688793322751726,
+          1.0,
+          1.0,
+          0.8174677467746776
+        ],
+        [
+          0.9209242399724511,
+          0.9320151196418633,
+          0.9853980092969509,
+          0.8701186568069463
+        ],
+        [
+          0.9454124212182319,
+          0.9898477866097837,
+          0.9951833021139953,
+          0.8083639617646631
+        ],
+        [
+          0.9254689405299882,
+          0.6773882573889726,
+          0.8470710280542011,
+          0.6486932142720333
+        ]
+      ]
+    },
+    "val832": {
+      "overall": [
+        0.9082077232978881,
+        0.9174074384692238,
+        0.9476330853309057,
+        0.7478853373317265
+      ],
+      "per_class": [
+        [
+          0.9605098094524536,
+          1.0,
+          1.0,
+          0.7834372861543635
+        ],
+        [
+          0.9179337557145619,
+          0.9090909090909091,
+          0.8948609146628949,
+          0.7478298943339712
+        ],
+        [
+          0.9772143135978065,
+          0.9333333333333333,
+          0.9884488448844883,
+          0.7841923898272178
+        ],
+        [
+          1.0,
+          0.9222898107840938,
+          1.0,
+          0.715679421044884
+        ],
+        [
+          0.9557944307593916,
+          1.0,
+          1.0,
+          0.7973267326732673
+        ],
+        [
+          0.8238058404646768,
+          0.92,
+          0.9756283320639753,
+          0.8391713602963176
+        ],
+        [
+          0.9523306515867226,
+          1.0,
+          1.0,
+          0.7734542198870689
+        ],
+        [
+          0.6780729848074926,
+          0.6545454545454545,
+          0.7221265910358877,
+          0.5419913944367215
+        ]
+      ]
+    },
+    "test": {
+      "overall": [
+        0.9375444259950956,
+        0.8936297332728167,
+        0.9578446153964748,
+        0.6970229419643703
+      ],
+      "per_class": [
+        [
+          0.9662102215574552,
+          0.8665468508590248,
+          0.9426085063152101,
+          0.6232544818079602
+        ],
+        [
+          0.9758997906541291,
+          0.9696969696969697,
+          0.9814755669115298,
+          0.7441315455840909
+        ],
+        [
+          0.8905187894196799,
+          0.875,
+          0.9856985698569856,
+          0.7500864372151501
+        ],
+        [
+          1.0,
+          0.7950480012420736,
+          0.9820678662293473,
+          0.671365054138864
+        ],
+        [
+          0.9196793896774362,
+          1.0,
+          1.0,
+          0.7328712871287129
+        ],
+        [
+          0.9215720192740118,
+          0.8809523809523809,
+          0.9101050596057969,
+          0.7102254076694894
+        ],
+        [
+          0.9032059674815173,
+          0.8332222348606564,
+          0.8881151182933807,
+          0.673440856116555
+        ],
+        [
+          0.9232692298965356,
+          0.9285714285714286,
+          0.9726862359595476,
+          0.6708084660541396
+        ]
+      ]
+    },
+    "old_test": {
+      "overall": [
+        0.9048560505206776,
+        0.9166190226683565,
+        0.9601394559813251,
+        0.6915704006605117
+      ],
+      "per_class": [
+        [
+          0.8851650511494205,
+          0.8845528974399977,
+          0.866084503660556,
+          0.5610451716676248
+        ],
+        [
+          0.8767823253981264,
+          0.9666666666666667,
+          0.9668463401597364,
+          0.7424840531522061
+        ],
+        [
+          0.8765905920845614,
+          0.8885200327187713,
+          0.9856985698569856,
+          0.7500864372151501
+        ],
+        [
+          1.0,
+          0.843355516516347,
+          0.9820678662293473,
+          0.671365054138864
+        ],
+        [
+          0.8857422839712795,
+          1.0,
+          1.0,
+          0.7328712871287129
+        ],
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "matching": {
+    "conf": 0.25,
+    "IoU": 0.5,
+    "original": {
+      "tp": [
+        104,
+        111
+      ],
+      "fn": [
+        24,
+        17
+      ],
+      "fp": [
+        26,
+        17
+      ],
+      "common": 100,
+      "iou": [
+        0.8486808651439623,
+        0.8612021538201983
+      ],
+      "confidence": [
+        0.7597324508428573,
+        0.8820624616742134
+      ],
+      "improved": 30,
+      "worse": 23,
+      "cases": [
+        [
+          "s03_00006.jpg",
+          [
+            1.0,
+            0.585515667335
+          ]
+        ],
+        [
+          "s13_00021.jpg",
+          [
+            0.666666666667,
+            -0.112646826298
+          ]
+        ],
+        [
+          "c03_00023.jpg",
+          [
+            0.428571428571,
+            0.226377767524
+          ]
+        ],
+        [
+          "s03_00018.jpg",
+          [
+            -0.333333333333,
+            0.001522264087
+          ]
+        ],
+        [
+          "s03_00012.jpg",
+          [
+            -0.333333333333,
+            0.011262161297
+          ]
+        ],
+        [
+          "s13_00108.jpg",
+          [
+            -0.2,
+            0.100135313586
+          ]
+        ]
+      ]
+    },
+    "revised": {
+      "tp": [
+        111,
+        120
+      ],
+      "fn": [
+        25,
+        16
+      ],
+      "fp": [
+        19,
+        8
+      ],
+      "common": 107,
+      "iou": [
+        0.8441535621822294,
+        0.8624323860844468
+      ],
+      "confidence": [
+        0.7544797865029808,
+        0.8774814558363406
+      ],
+      "improved": 33,
+      "worse": 20
+    },
+    "eight_tp_fn_fp": [
+      [
+        56,
+        10,
+        7
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        14,
+        2,
+        0
+      ],
+      [
+        13,
+        3,
+        0
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        37,
+        5,
+        3
+      ],
+      [
+        47,
+        9,
+        9
+      ],
+      [
+        52,
+        4,
+        7
+      ]
+    ]
+  },
+  "old_video": {
+    "counts": [
+      [
+        8,
+        8,
+        5
+      ],
+      [
+        12,
+        9,
+        0
+      ]
+    ],
+    "checks": {
+      "background": [
+        [
+          30,
+          30
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "horizontal": [
+        [
+          40,
+          45
+        ],
+        [
+          25,
+          45
+        ]
+      ],
+      "shoe": [
+        [
+          1,
+          30
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    }
+  },
+  "new_video": {
+    "hits": [
+      13,
+      14,
+      19
+    ],
+    "total": [
+      13,
+      14,
+      19
+    ],
+    "fn": 0,
+    "fp": 2,
+    "empty": [
+      37,
+      37
+    ]
+  },
+  "demo": {
+    "fps": 20,
+    "duration": 105.7,
+    "sha256": "efec98e73bc77ab6174840a36cf55042d8ed4a67c482d571c1573c606f0c921f",
+    "timeline": "demo_sup/timeline.csv"
   }
 }
